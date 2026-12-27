@@ -126,8 +126,21 @@
             </section>
 
             <!-- Clean 2-Card Teaser Strip Linking to E-Bike & Cities -->
-            <section class="py-16 sm:py-24 bg-white">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <section class="relative isolate py-16 sm:py-24 overflow-hidden bg-curveBlack">
+                <video
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    aria-label="Curve Electric e-bikes in action"
+                    class="absolute inset-0 w-full h-full object-cover object-center"
+                >
+                    <source src="curve-ebike.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+                <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
+                <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
                         <div class="rounded-3xl bg-curveSurface border border-curveBorder p-8 sm:p-12 flex flex-col justify-between hover:shadow-lg transition-shadow">
                             <div>
@@ -154,22 +167,19 @@
                 </div>
             </section>
 
-            <section class="bg-white py-8 sm:py-12">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <img
-                        src="how-to-ride.png"
-                        alt="Curve Electric e-bike ready for a ride"
-                        class="w-full aspect-[16/9] object-cover object-center rounded-3xl shadow-sm"
-                    />
-                </div>
-            </section>
-
             <!-- Minimal 3-Step Visual "Locate / Unlock / Dock" -->
-            <section class="py-16 sm:py-24 bg-curveSurface border-y border-curveBorder">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <section class="relative isolate mt-8 sm:mt-12 py-16 sm:py-24 overflow-hidden">
+                <img
+                    src="blog-shark-tank-02.png"
+                    alt=""
+                    aria-hidden="true"
+                    class="absolute inset-0 w-full h-full object-cover object-center"
+                />
+                <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
+                <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="text-center max-w-2xl mx-auto mb-12">
-                        <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight">How to Ride</h2>
-                        <p class="text-gray-600 mt-3 text-base sm:text-lg">Three quick steps to a cleaner commute.</p>
+                        <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-white">How to Ride</h2>
+                        <p class="text-white/90 mt-3 text-base sm:text-lg">Three quick steps to a cleaner commute.</p>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                         <div class="bg-white rounded-3xl p-8 border border-curveBorder">
